@@ -50,3 +50,4 @@ Miten usein riski todennäköisesti realisoituu esim.
 ![187872500-7091f8b2-996d-4195-a302-d80596b08bb1](https://user-images.githubusercontent.com/97436967/187873706-aebd96e5-f624-4489-9fbc-44b5fc11f785.png)
 
 
+
